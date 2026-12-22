@@ -27,5 +27,5 @@
 ## Tools
 
 * [Price Tracker](https://keepa.com) - Track and compare prices to ensure you're getting the best deal
-* [Taskade](https://www.taskade.com/pricing) - Taskade Genesis turns one prompt into a working app. New subscribers: enter **CYBER** on the payment page for **30% off the first year** of a yearly plan (for example Pro **$84** the first year, then **$120**/yr; Pro is **$10**/mo when you pay for the year before the code). Yearly plans qualify. First-time customers only, through **December 31, 2026**, 11:59 PM Pacific.
+* [Taskade](https://www.taskade.com/pricing) - Taskade Genesis turns one prompt into a working app. New subscribers: enter **CYBER** on the payment page for **30% off the first year** of a yearly plan. Yearly Starter, Pro, Business and Max plans qualify. First-time customers only, through **December 31, 2026**, 11:59 PM Pacific.
 
